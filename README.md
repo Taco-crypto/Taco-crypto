@@ -29,3 +29,11 @@ and competing with friends.
 - Build personal projects
 - Learn technical English
 - Become a better developer
+
+
+
+## Socials
+
+[![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/313dj7lh5g3iegcqgge7kvmisb24?si=ba9519b6a80a4026)
+
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/449814452976484354)
