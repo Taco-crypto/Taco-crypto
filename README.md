@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="ko.png" width="100%">
+</p>
 # Hi, I'm Daniil 
 
 I'm an Information Systems student from Almaty, Kazakhstan.
