@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Daniil 
 
-<!--
-**Taco-crypto/Taco-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Information Systems student from Almaty, Kazakhstan.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Currently studying Information Systems
+- Learning Python and software development
+- Interested in Linux, databases and backend development
+- Passionate about snowboarding and 3D modeling
+
+## Technologies
+
+- Python
+- SQL
+- Linux
+- Git & GitHub
+- Blender
+
+## Current project
+
+Snowboard Tracker — an application for tracking
+snowboarding sessions, analyzing statistics
+and competing with friends.
+
+## Goals
+
+- Improve my programming skills
+- Build personal projects
+- Learn technical English
+- Become a better developer
