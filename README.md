@@ -1,7 +1,6 @@
 <p align="center">
   <img src="ko.png" width="100%">
 </p>
----
 
 ## Hi, I'm Daniil 
 
