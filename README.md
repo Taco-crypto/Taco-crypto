@@ -16,6 +16,8 @@ I'm an Information Systems student from Almaty, Kazakhstan.
 ## Technologies
 
 - Python
+- С++
+- HTML&CSS
 - SQL
 - Linux
 - Git & GitHub
